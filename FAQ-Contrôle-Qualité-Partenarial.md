@@ -1,5 +1,7 @@
 ## Questions fréquemment posées lors du Contrôle Qualité Partenarial
 
+### Questions thématiques
+
 ---
 
 **Q.**  Comment classer le couvert (CS) des bassins de récupération et d’infiltration des eaux pluviales ou des bassins de compensation de remontée de nappe phréatique ?
@@ -12,7 +14,7 @@
 - Plus rarement, en **CS6.4.1 Formations herbacées humides continentales**, lorsqu’à l'évidence les bassins sont humides, avec des roseaux ou autres et plutôt en milieux naturels ou agricoles.
 Pour rappel, l'usage (US) de ces objets est **US3.1.6 Autres emprises collectives**.
 
----
+### A propos des référentiels
 
 **Q.** La photo aérienne de 1998 semble être décalée par rapport aux données ?
 
@@ -20,13 +22,13 @@ Pour rappel, l'usage (US) de ces objets est **US3.1.6 Autres emprises collective
 
 **R.** L'image 1998 sur le Nord-Pas-De-Calais présente un problème de projection, des investigations sont en cours. Cependant, il n'y a pas d'incidence pour le contrôle.
 
----
+### Questions techniques
 
 **Q.** Comment signaler une erreur manifeste ne faisant pas partie du tirage aléatoire du CQE ?
 
 **R.** Créer une nouvelle couche de données à part (Point,EPSG:2154), ne pas ajouter d'objet directement dans les couches diffusées par le CQE.
 
-### Procédure dans QGIS :
+**Procédure dans QGIS :**
 
 **Menu _Couche_ **: _Créer une nouvelle couche_ > _Nouvelle couche GeoPackage_
 - Sélectionner le GPKG existant d'une zone test dans laquelle vous voulez ajouter un signalement (hors tirage CQE)
