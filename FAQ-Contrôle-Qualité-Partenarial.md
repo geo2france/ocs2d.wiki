@@ -2,8 +2,6 @@
 
 ### Questions thématiques
 
----
-
 **Q.**  Comment classer le couvert (CS) des bassins de récupération et d’infiltration des eaux pluviales ou des bassins de compensation de remontée de nappe phréatique ?
 
 ![bassin_retention](https://raw.githubusercontent.com/geo2france/ocs2d/main/documentation/img/bassin_retention_1.jpg)
@@ -14,13 +12,17 @@
 - Plus rarement, en **CS6.4.1 Formations herbacées humides continentales**, lorsqu’à l'évidence les bassins sont humides, avec des roseaux ou autres et plutôt en milieux naturels ou agricoles.
 Pour rappel, l'usage (US) de ces objets est **US3.1.6 Autres emprises collectives**.
 
-### A propos des référentiels
+---
+
+### Questions référentiels
 
 **Q.** La photo aérienne de 1998 semble être décalée par rapport aux données ?
 
 ![ortho_1998_decal](https://raw.githubusercontent.com/geo2france/ocs2d/main/documentation/img/ortho_1998_1.png)
 
 **R.** L'image 1998 sur le Nord-Pas-De-Calais présente un problème de projection, des investigations sont en cours. Cependant, il n'y a pas d'incidence pour le contrôle.
+
+---
 
 ### Questions techniques
 
