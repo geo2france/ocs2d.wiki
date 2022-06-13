@@ -3,6 +3,7 @@
 ---
 
 **Q.** La photo aérienne de 1998 semble être décalée par rapport aux données ?
+![ortho_1998_decal](https://raw.githubusercontent.com/geo2france/ocs2d/main/documentation/img/ortho_1998_1.png)
 
 **R.** L'image 1998 sur le Nord-Pas-De-Calais présente un problème de projection, des investigations sont en cours. Cependant, il n'y a pas d'incidence pour le contrôle.
 
