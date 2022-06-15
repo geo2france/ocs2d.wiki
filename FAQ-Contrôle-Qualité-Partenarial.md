@@ -15,7 +15,7 @@ Pour rappel, l'usage (US) de ces objets est **US3.1.6 Autres emprises collective
 **Q.** Concernant les plans d’eau ouvert ou fermé, qui sont utilisés ou associés à des activités récréatives ou à des parcs / espaces verts, sont-ils à conserver en **US7.0.0 Usages indéterminés** ou peuvent ou doivent-ils associés à cette activité (ex : si un usage US3.2.1 Parcs et espaces verts paysagers est indiqué autour du plan d’eau, le plan d’eau doit-il être mis dans la même classe d’usage ?).
 
 **R.** Si un plan d'eau est paysager (comme souvent dans les parcs, mais aussi les golfs par exemple), il reste en **US7.0.0 Usages indéterminés**. S'il y a un usage (pédalo, pêche, huttes, etc.), il bascule en **US3.2.5 Complexes culturels et zones de loisirs**.
-Néanmoins, si c'est un grand lac et qu'il y a un petit local de kayak ou pédalo, il est un peu exagéré de le mettre en *US3.2.5 Complexes culturels et zones de loisirs**. On laisse alors l'appréciation au photo-interprète/contrôleur.
+Néanmoins, si c'est un grand lac et qu'il y a un petit local de kayak ou pédalo, il est un peu exagéré de le mettre en _US3.2.5 Complexes culturels et zones de loisirs_. On laisse alors l'appréciation au photo-interprète/contrôleur.
 
 ---
 
