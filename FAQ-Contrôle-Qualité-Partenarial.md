@@ -17,6 +17,14 @@ Pour rappel, l'usage (US) de ces objets est **US3.1.6 Autres emprises collective
 **R.** Si un plan d'eau est paysager (comme souvent dans les parcs, mais aussi les golfs par exemple), il reste en **US7.0.0 Usages indéterminés**. S'il y a un usage (pédalo, pêche, huttes, etc.), il bascule en **US3.2.5 Complexes culturels et zones de loisirs**.
 Néanmoins, si c'est un grand lac et qu'il y a un petit local de kayak ou pédalo, il est un peu exagéré de le mettre en _US3.2.5 Complexes culturels et zones de loisirs_. On laisse alors l'appréciation au photo-interprète/contrôleur.
 
+**Q.** Est-ce qu'une coopérative agricole composée de silos et de hangars est à classé en **US1.1.7 Infrastructures agricoles** ou **US2.1.1 Zones industrielles et activités économiques** ?
+
+![cooperative_agricole](https://raw.githubusercontent.com/geo2france/ocs2d/main/documentation/img/infra_agricole_1.png)
+
+**R** Il faut le code en **US1.1.7 Infrastructures agricoles**. La plupart des hangars qui se trouvent isolés dans l'agricole (cultures ou prairies) vont être classés en **US1.1.7 Infrastructures agricoles** parce qu'il est peu probable que ce soit autre chose.
+ 
+En revanche, si rien n'est visible pour les hangars isoles en ville ou en périphérie de ville (silo, engins, ensilage, ballots, etc.), il faut être plus prudent et choisir **US2.1.1 Zones industrielles et activités économiques**. Les fermes urbaines sont de plus en plus rares et ne se trouvent plus que dans les villages (~ < 3000 hab).
+ 
 ---
 
 ### Questions référentiels
