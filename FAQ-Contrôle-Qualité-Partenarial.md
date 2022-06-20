@@ -28,6 +28,14 @@ Néanmoins, si c'est un grand lac et qu'il y a un petit local de kayak ou pédal
 **R** Il faut le code en **US1.1.7 Infrastructures agricoles**. La plupart des hangars qui se trouvent isolés dans l'agricole (cultures ou prairies) vont être classés en **US1.1.7 Infrastructures agricoles** parce qu'il est peu probable que ce soit autre chose.
  
 En revanche, si rien n'est visible pour les hangars isoles en ville ou en périphérie de ville (silo, engins, ensilage, ballots, etc.), il faut être plus prudent et choisir **US2.1.1 Zones industrielles et activités économiques**. Les fermes urbaines sont de plus en plus rares et ne se trouvent plus que dans les villages (~ < 3000 hab).
+
+---
+
+**Q.** Comment classer efficacement des objets avec des alignements d'arbres et comment gérer les coulées vertes ?
+
+![voie_alignement_arbre](https://raw.githubusercontent.com/geo2france/ocs2d/main/documentation/img/alignement_arbre_voirie_1.jpg)
+
+**R** Les anciennes voies ferrées avec chemins et herbes sont codés **US4.5.0 Espaces associés aux réseaux de transport** (considérées comme voies douces). S'il n'y a pas de continuité et qu'il est possible de distinguer des aménagements (bancs, table de pique-nique), le code adapté serait de **US3.2.1 Parcs et espaces verts paysagers**.
  
 ---
 
