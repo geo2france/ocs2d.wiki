@@ -39,6 +39,14 @@ En revanche, si rien n'est visible pour les hangars isoles en ville ou en périp
  
 ---
 
+**Q.** Un certain nombre de polygone en CS6.1.1 (prairie mésophile) au milieu d’espaces boisés faisant penser à des clairières.
+Le dictionnaire indique que les clairières peuvent être classées en CS6.6.0. Comment faire la distinction ? Par défaut ce qui semble être une prairie peut-être mis en CS6.6.0 si elle est dans la forêt ?
+
+
+**R** Les clairières (surface enherbées naturelles c-a-d "cultivées ou pâturées") sont en CS6.6.0. Il est vrai qu'il arrive que des prairies soient en forêt, mais c'est assez rare. C'est parfois trompeur, car pour la pratique de la chasse, les clairières peuvent être entretenues (fauchées) mais dans ce cas, il faut se rapporter au contexte : accès, distance au bord, etc. Il y a peu de chance qu'un agriculteur place du bétail en pleine forêt ou faire du foin.
+ 
+---
+
 ### Questions référentiels
 
 **Q.** La photo aérienne de 1998 semble être décalée par rapport aux données ?
